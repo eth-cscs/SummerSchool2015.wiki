@@ -1,6 +1,40 @@
 You have been given a course account with a username of the form courseXX (for some number XX) and
 a password. The account is already active and will be valid until the end of the summer school.
 
+## List of student accounts
+| Username | FamilyName |
+| ---- | ----- |
+| course47 | Aguilar | Leonel |
+| course58 | Alejandre_Urzua_Torres | Carolina |
+| course48 | Banerji | Ranajoy |
+| course31 | Beczek | Barna |
+| course56 | Brickel | Sebastian |
+| course43 | Christen | Patrik |
+| course50 | Churakov | Sergey |
+| course39 | Di_Stasio | Luca |
+| course38 | Economides | Athena |
+| course55 | Eftekhari | Aryan |
+| course60 | Fuchs | Roman |
+| course41 | Grosheintz-Laval | Luc |
+| course36 | Jansen | Gunnar |
+| course45 | Kalavsky | Peter |
+| course40 | Kulakova | Lina |
+| course44 | Osterried | Katherine |
+| course57 | Proppe | Jonny |
+| course53 | Raimondi | Simone |
+| course35 | Reza | Sohrabi |
+| course32 | Ruedisuehli | Stefan |
+| course46 | Sager | Korbinian |
+| course34 | Sanjeevi | Sathish |
+| course52 | Simpson | Toby |
+| course49 | Stein | Christopher |
+| course42 | Stenke | Andrea |
+| course33 | Treccani | Adrien |
+| course51 | Vaucher | Alain |
+| course54 | Vecchi | Edoardo |
+| course37 | Wittor | Denis |
+| course59 | Zolfaghari | Hadi |
+
 ##  Step1: the login node - Ela
 
 In order to gain access to CSCS systems, you need to first access our front-end machine Ela which is
