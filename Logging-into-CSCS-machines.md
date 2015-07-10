@@ -5,7 +5,7 @@ a password. The account is already active and will be valid until the end of the
 | Username | FamilyName |
 | ---- | ----- |
 | course47 | Aguilar | Leonel |
-| course58 | Alejandre_Urzua_Torres | Carolina |
+| course58 | Urzua_Torres | Carolina |
 | course48 | Banerji | Ranajoy |
 | course31 | Beczek | Barna |
 | course56 | Brickel | Sebastian |
