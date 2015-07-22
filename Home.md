@@ -8,3 +8,7 @@ Welcome to the SummerSchool2015 wiki!
         * [OpenMP](https://github.com/eth-cscs/SummerSchool2015/raw/master/openmp/openmp.pdf)
     * Slides day2: 
         * [OpenMP](https://github.com/eth-cscs/SummerSchool2015/raw/master/openmp/openmp-optimization.pdf)
+    * Slides day3: 
+        * [MPI01](https://github.com/eth-cscs/SummerSchool2015/raw/master/mpi/slides/01.MPI_Intro.pdf)
+        * [MPI02](https://github.com/eth-cscs/SummerSchool2015/raw/master/mpi/slides/02.MPI_pt2pt.pdf)
+        * [MPI03](https://github.com/eth-cscs/SummerSchool2015/raw/master/mpi/slides/03.MPI_Coll.pdf)
