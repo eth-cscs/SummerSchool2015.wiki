@@ -14,4 +14,8 @@ Welcome to the SummerSchool2015 wiki!
     * [MPI03](https://github.com/eth-cscs/SummerSchool2015/raw/master/mpi/slides/03.MPI_Coll.pdf)
     * [Debug](https://github.com/eth-cscs/SummerSchool2015/raw/master/slides/debug.pdf)
 * Slides day4: 
+    * [MPI04](https://github.com/eth-cscs/SummerSchool2015/raw/master/mpi/slides/04.MPI_Topo.pdf)
+    * [MPI05](https://github.com/eth-cscs/SummerSchool2015/raw/master/mpi/slides/05.MPI_Type.pdf)
+    * [MPI06](https://github.com/eth-cscs/SummerSchool2015/raw/master/mpi/slides/06.MPI_Miniapp.pdf)
+    * [MPI07](https://github.com/eth-cscs/SummerSchool2015/raw/master/mpi/slides/07.MPI_Extra.pdf)
     * [Performance](https://github.com/eth-cscs/SummerSchool2015/raw/master/slides/performanceTools.pdf)
