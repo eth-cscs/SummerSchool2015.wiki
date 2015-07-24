@@ -19,3 +19,5 @@ Welcome to the SummerSchool2015 wiki!
     * [MPI06](https://github.com/eth-cscs/SummerSchool2015/raw/master/mpi/slides/06.MPI_Miniapp.pdf)
     * [MPI07](https://github.com/eth-cscs/SummerSchool2015/raw/master/mpi/slides/07.MPI_Extra.pdf)
     * [Performance](https://github.com/eth-cscs/SummerSchool2015/raw/master/slides/performanceTools.pdf)
+* Slides day5:
+    * [Visu+IO](https://github.com/eth-cscs/SummerSchool2015/raw/master/miniapp/Visu%2BIO/Visu%2BIO.pdf)
